@@ -1,0 +1,112 @@
+body {
+  margin: 0;
+  padding: 0;
+  background-color: whitesmoke;
+}
+header {
+  background-color: black;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1em 2em;
+}
+
+h1 {
+  margin: 0;
+  color: white;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+}
+
+.presentation {
+  background-color: whitesmoke;
+  background-size: cover;
+  display: flex;
+  align-items: center;
+  color: black;
+}
+
+.presentation img {
+  width: 25rem;
+  height: auto;
+  margin-top: 15rem;
+  margin-left: 8rem;
+  margin-right: 8rem;
+  margin-bottom: 15rem;
+}
+
+.presentation p {
+  font-size: 2rem;
+}
+
+main {
+  background-color: whitesmoke;
+  font-size: 20px;
+}
+#exercice1 {
+  background-color: black;
+  color: white;
+  padding: 1rem;
+}
+
+#exercice1 img {
+  border: 3px solid white;
+  border-radius: 5px;
+}
+#exercice1 a {
+  color: white;
+}
+
+.exercice2 {
+  background-color: white;
+  color: black;
+  padding: 1rem;
+}
+.exercice2 img {
+  border: 3px solid black;
+  border-radius: 5px;
+}
+.exercice2 a {
+  color: black;
+}
+.exercice3 {
+  background-color: black;
+  color: white;
+  padding: 1rem;
+}
+.exercice3 img {
+  border: 3px solid white;
+  border-radius: 5px;
+}
+.exercice3 a {
+  color: white;
+}
+.exercice4 {
+  background-color: white;
+  color: black;
+  padding: 1rem;
+}
+
+.exercice4 img {
+  border: 3px solid black;
+  border-radius: 5px;
+}
+.exercice4 a {
+  color: black;
+}
+footer {
+  margin-top: 3rem;
+  background-color: black;
+  align-items: center;
+  color: white;
+}
+
+footer a {
+  color: white;
+  text-align: center;
+}
